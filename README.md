@@ -132,6 +132,31 @@ confidentiality requirements.
 
 ---
 
+### Python Utilities
+
+![Python Utilities](./python-utilities-banner.png)
+
+A collection of Python command-line tools developed
+as part of my education at School 21, focusing on
+data processing, algorithms and reliable software design.
+
+**Key skills:**
+
+- Python programming
+- Data structures and algorithms
+- CSV and JSON processing
+- Command-line interfaces
+- Input validation and error handling
+- Automated unit testing
+
+**Tech stack:** Python, argparse, unittest, GitHub Actions.
+
+🔒 **Source code:** Private repository.
+Available upon request, subject to educational
+confidentiality requirements.
+
+---
+
 ## 04 // Education
 
 - Moscow Polytechnic University
