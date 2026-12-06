@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Subbotina-Valeria — Developer Portfolio">
+</p>
 
 # Valeria Subbotina
 
