@@ -107,6 +107,31 @@ based on available ingredients.
 
 [Source code & documentation](https://github.com/Subbotina-Valeria/FridgeFlow)
 
+
+### Simple Bash Utilities
+
+![Simple Bash Utilities](./simple-bash-banner.png)
+
+A systems programming project developed as part of my
+education at School 21, focusing on text processing,
+dynamic memory management and Linux command-line tools.
+
+**Key skills:**
+
+- C programming
+- File and stream processing
+- POSIX regular expressions
+- Dynamic memory management
+- Automated testing and CI
+
+**Tech stack:** C11, GCC, Linux, POSIX, Make, Python.
+
+🔒 **Source code:** Private repository.
+Available upon request, subject to educational
+confidentiality requirements.
+
+---
+
 ## 04 // Education
 
 - Moscow Polytechnic University
