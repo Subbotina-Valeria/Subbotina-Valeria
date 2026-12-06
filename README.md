@@ -83,11 +83,29 @@ Pydantic, Jinja2, Pytest.
 
 [Source code & documentation](https://github.com/Subbotina-Valeria/TaskFlow)
 
-### FridgeFlow
-Desktop application for food inventory
-and recipe management.
 
-`C#` `.NET` `WPF` `JSON`
+### [FridgeFlow](https://github.com/Subbotina-Valeria/FridgeFlow)
+
+![FridgeFlow](https://raw.githubusercontent.com/Subbotina-Valeria/FridgeFlow/main/docs/banner.png)
+
+A desktop application for managing food inventory,
+tracking expiration dates and finding recipes
+based on available ingredients.
+
+**Key features:**
+
+- Food inventory management
+- Expiration date tracking
+- Recipe matching and ingredient calculation
+- Automatic ingredient deduction using FEFO
+- Custom recipes and shopping lists
+- Object-oriented architecture
+- Local JSON storage
+- Automated regression checks
+
+**Tech stack:** C#, .NET 10, WPF, XAML, JSON, OOP.
+
+[Source code & documentation](https://github.com/Subbotina-Valeria/FridgeFlow)
 
 ## 04 // Education
 
