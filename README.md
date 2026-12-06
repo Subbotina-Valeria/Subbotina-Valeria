@@ -16,17 +16,48 @@ and data processing.
 
 Open to internships and junior opportunities.
 
+
 ## 02 // Tech stack
 
-**Languages:** Python, C#, SQL, Bash
+### Programming languages
 
-**Backend:** FastAPI, HTTP, JSON, CRUD
+![Python](https://img.shields.io/badge/Python-192633?style=for-the-badge&logo=python&logoColor=7EE0D2)
+![C#](https://img.shields.io/badge/C%23-192633?style=for-the-badge&logoColor=7EE0D2)
+![SQL](https://img.shields.io/badge/SQL-192633?style=for-the-badge&logoColor=7EE0D2)
+![Bash](https://img.shields.io/badge/Bash-192633?style=for-the-badge&logo=gnubash&logoColor=7EE0D2)
 
-**Databases:** SQLite, SQLAlchemy
+### Backend development
 
-**Tools:** Git, Linux, WSL, jq, awk, GNS3
+![FastAPI](https://img.shields.io/badge/FastAPI-192633?style=for-the-badge&logo=fastapi&logoColor=7EE0D2)
+![HTTP](https://img.shields.io/badge/HTTP-192633?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-192633?style=for-the-badge&logo=json&logoColor=7EE0D2)
+![CRUD](https://img.shields.io/badge/CRUD-192633?style=for-the-badge)
 
-**Desktop development:** .NET, WPF
+### Databases & ORM
+
+![SQLite](https://img.shields.io/badge/SQLite-192633?style=for-the-badge&logo=sqlite&logoColor=7EE0D2)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-192633?style=for-the-badge&logo=sqlalchemy&logoColor=7EE0D2)
+
+### Data processing
+
+![CSV](https://img.shields.io/badge/CSV-192633?style=for-the-badge)
+![TSV](https://img.shields.io/badge/TSV-192633?style=for-the-badge)
+![jq](https://img.shields.io/badge/jq-192633?style=for-the-badge)
+![awk](https://img.shields.io/badge/awk-192633?style=for-the-badge)
+
+### Desktop development
+
+![.NET](https://img.shields.io/badge/.NET-192633?style=for-the-badge&logo=dotnet&logoColor=7EE0D2)
+![WPF](https://img.shields.io/badge/WPF-192633?style=for-the-badge)
+
+### Development tools
+
+![Git](https://img.shields.io/badge/Git-192633?style=for-the-badge&logo=git&logoColor=7EE0D2)
+![GitHub](https://img.shields.io/badge/GitHub-192633?style=for-the-badge&logo=github&logoColor=7EE0D2)
+![Linux](https://img.shields.io/badge/Linux-192633?style=for-the-badge&logo=linux&logoColor=7EE0D2)
+![WSL](https://img.shields.io/badge/WSL-192633?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-192633?style=for-the-badge)
+![GNS3](https://img.shields.io/badge/GNS3-192633?style=for-the-badge)
 
 ## 03 // Selected projects
 
