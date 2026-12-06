@@ -62,10 +62,26 @@ I work on personal and academic projects to gain practical development experienc
 
 ## 03 // Selected projects
 
-### TaskFlow
-Task and project management web application.
+### [TaskFlow](https://github.com/Subbotina-Valeria/TaskFlow)
 
-`Python` `FastAPI` `SQLAlchemy` `SQLite`
+![TaskFlow](https://raw.githubusercontent.com/Subbotina-Valeria/TaskFlow/main/docs/banner.png)
+
+A web application for managing tasks, organizing projects
+and tracking progress.
+
+**Key features:**
+
+- Task and project management
+- HTTP API and CRUD operations
+- Search, filtering and scheduling
+- Project analytics and progress tracking
+- Data validation and relational database design
+- Automated testing and CI with GitHub Actions
+
+**Tech stack:** Python, FastAPI, SQLAlchemy, SQLite,
+Pydantic, Jinja2, Pytest.
+
+[Source code & documentation](https://github.com/Subbotina-Valeria/TaskFlow)
 
 ### FridgeFlow
 Desktop application for food inventory
