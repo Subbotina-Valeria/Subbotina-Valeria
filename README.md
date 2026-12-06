@@ -86,7 +86,7 @@ Pydantic, Jinja2, Pytest.
 
 ### [FridgeFlow](https://github.com/Subbotina-Valeria/FridgeFlow)
 
-![FridgeFlow](https://raw.githubusercontent.com/Subbotina-Valeria/FridgeFlow/main/docs/banner.png)
+![FridgeFlow](https://raw.githubusercontent.com/Subbotina-Valeria/FridgeFlow/main/docs/banner-v2.png)
 
 A desktop application for managing food inventory,
 tracking expiration dates and finding recipes
