@@ -5,22 +5,15 @@
 
 ## 01 // About me
 
-I'm Valeria, an aspiring Python developer studying
-Information Systems and Technologies at Moscow
-Polytechnic University and participating in School 21.
+I'm a junior Python developer currently studying at School 21, an educational initiative by Sber, and pursuing a degree in Information Systems and Technologies at Moscow Polytechnic University.
 
-I enjoy turning ideas into working applications —
-from designing application logic and databases
-to implementing backend functionality.
+My main areas of interest are:
 
-My main interests are:
+- Backend development and API design
+- Databases and software architecture
+- Data Science and machine learning
 
-- Backend engineering and API development
-- Database design and application architecture
-- Data processing and machine learning
-
-Currently developing my technical skills through
-hands-on projects.
+I work on personal and academic projects to gain practical development experience.
 
 **Open to internships and junior opportunities.**
 
