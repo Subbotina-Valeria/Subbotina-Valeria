@@ -2,11 +2,6 @@
   <img src="./banner.png" width="100%" alt="Subbotina-Valeria — Developer Portfolio">
 </p>
 
-# Valeria Subbotina
-
-### Building systems. Exploring data.
-
-Python Developer | Backend & Data Science
 
 ## 01 // About me
 
