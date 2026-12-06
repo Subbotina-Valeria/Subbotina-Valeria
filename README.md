@@ -157,6 +157,33 @@ confidentiality requirements.
 
 ---
 
+
+### Data Processing Toolkit
+
+![Data Processing Toolkit](./data-processing-banner.png)
+
+A data processing project developed as part of my
+education at School 21, focusing on automated ETL
+workflows and UNIX command-line tools.
+
+**Key skills:**
+
+- ETL pipeline development
+- Structured data processing
+- Data transformation and aggregation
+- Data validation
+- Shell scripting and automation
+- Automated regression testing
+
+**Tech stack:** Bash, Linux, jq, awk, JSON, CSV,
+Python, GitHub Actions.
+
+🔒 **Source code:** Private repository.
+Available upon request, subject to educational
+confidentiality requirements.
+
+---
+
 ## 04 // Education
 
 - Moscow Polytechnic University
